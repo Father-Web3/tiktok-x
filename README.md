@@ -51,6 +51,10 @@ export THEOS=~/theos
 make -C movabledownload FINALPACKAGE=1
 ```
 
+## Contact
+
+Questions, bug reports or ideas: [owner@fatherlab.dev](mailto:owner@fatherlab.dev). You can also open an [issue](https://github.com/Father-Web3/tiktok-x/issues).
+
 ## License
 
 Copyright (C) 2026 Father Lab. MovableDownload is free software under the
