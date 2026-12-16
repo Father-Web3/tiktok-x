@@ -31,7 +31,7 @@
 ## Install with Feather
 
 1. Get your own copy of **TikTok 47.9.0** as a decrypted IPA. TikTok X is made for this exact version.
-2. Download **TikTokX-1.2.4.zip** from [Releases](https://github.com/Father-Web3/tiktok-x/releases/latest) and unzip it.
+2. Download **TikTokX-1.2.4.zip** from [Releases](https://github.com/Father-Web3/tiktok-x/releases/latest) or [fatherlab.dev](https://fatherlab.dev/downloads/TikTokX-1.2.4.zip) and unzip it.
 3. In **Feather**, import the IPA, add **CleanTok.dylib** and **MovableDownload.dylib** as tweaks, then sign and install.
 4. Open TikTok and **press and hold the Profile tab** at the bottom right to open CleanTok settings. Holding three fingers on the screen works too.
 
