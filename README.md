@@ -53,7 +53,7 @@ make -C movabledownload FINALPACKAGE=1
 
 ## Contact
 
-Questions, bug reports or ideas: [owner@fatherlab.dev](mailto:owner@fatherlab.dev). You can also open an [issue](https://github.com/Father-Web3/tiktok-x/issues).
+Questions, bug reports or ideas: [owner@fatherlab.dev](mailto:owner@fatherlab.dev). You can also open an [issue](https://github.com/Father-Web3/tiktok-x/issues), or join the [Telegram channel](https://t.me/+4e7oSEicu_xmYTdi) for updates and to get in touch.
 
 ## License
 
